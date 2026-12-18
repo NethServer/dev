@@ -26,7 +26,7 @@ Nethesis products use two design systems:
   open to the members of the Nethesis Figma team.
 * **[Carbon Design System v10](https://v10.carbondesignsystem.com/)**, for NethServer 8, with the
   [ns8-ui-lib](https://nethserver.github.io/ns8-ui-lib/) components and the
-  [Carbon Components Vue](https://vue.carbondesignsystem.com/vue2/) library.
+  [Carbon Components Vue](https://nethserver.github.io/carbon-components-vue/) library.
 
 The writing guidelines and the glossary of Nebula apply to every product, NethServer 8 included:
 
