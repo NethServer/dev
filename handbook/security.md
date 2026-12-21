@@ -48,7 +48,7 @@ the vulnerabilities; in duly justified cases, where manufacturers consider the s
 the security benefits, they may delay making public information regarding a fixed vulnerability until after users have
 been given the possibility to apply the relevant patch;
 
-We have chosen [Trivy](https://trivy.dev/latest/) as our tool for generating SBOMs. Trivy supports three output formats:
+We have chosen [Trivy](https://trivy.dev/docs/latest/guide/) as our tool for generating SBOMs. Trivy supports three output formats:
 
 - **SARIF standard CVE**: This format is integrated into GitHub's code scanning feature, allowing for continuous vulnerability monitoring.
 - **GitHub Dependency Graph format**: This format provides a snapshot of the current dependencies under the Insights tab but does not maintain a historical record.
